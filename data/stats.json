@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "status": "ok",
-  "updatedAt": "2026-12-01T18:10:37Z",
+  "updatedAt": "2026-12-01T18:37:23Z",
   "message": "Публичные данные получены через YouTube Data API.",
   "channel": {
     "id": "UChGJhHxy5IUjoXQbmtGxviQ",
@@ -9,11 +9,23 @@
     "description": "\"Сквозь тернии - к звёздам!\"\n\n[ТГК: https://t.me/JexiCZ_2]\n[Discord: discord.gg/j8WjgpacUM]\n",
     "customUrl": "@jexicz",
     "thumbnail": "https://yt3.ggpht.com/2IgEGVZdDS_jWfiAlWbmqcCW-Ggw51xSFatI85AeUqeP9lnZ70UpFbH1IBNvR3-kE9K1GOWuWA=s800-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/lk8ffE8A21sAc-jgdDcqXcVdePaKH051cpME4HTAC_nRAYph9_HSGk___DT0iiZDDKRQkQsIug",
     "subscribers": 119,
     "subscriberCountVisible": true,
     "views": 52432,
     "videoCount": 17,
-    "uploadsPlaylistId": "UUhGJhHxy5IUjoXQbmtGxviQ"
+    "uploadsPlaylistId": "UUhGJhHxy5IUjoXQbmtGxviQ",
+    "totals": {
+      "likes": 578,
+      "comments": 173,
+      "videosScanned": 17,
+      "playlistItemsFound": 17,
+      "complete": true,
+      "scannedAt": "2026-12-01T18:37:23Z",
+      "missingLikeStats": 0,
+      "missingCommentStats": 0,
+      "maxVideos": 20000
+    }
   },
   "latestVideos": [
     {
@@ -22,7 +34,8 @@
       "publishedAt": "2026-11-16T16:20:45Z",
       "thumbnail": "https://i.ytimg.com/vi/jnHGNUdnUiQ/maxresdefault.jpg",
       "viewCount": 2435,
-      "likeCount": 17
+      "likeCount": 17,
+      "commentCount": 4
     },
     {
       "id": "L3cMcR-ytkc",
@@ -30,7 +43,8 @@
       "publishedAt": "2026-11-09T16:23:52Z",
       "thumbnail": "https://i.ytimg.com/vi/L3cMcR-ytkc/maxresdefault.jpg",
       "viewCount": 295,
-      "likeCount": 11
+      "likeCount": 11,
+      "commentCount": 5
     },
     {
       "id": "qmGyHzJF-kg",
@@ -38,7 +52,8 @@
       "publishedAt": "2026-11-08T22:47:53Z",
       "thumbnail": "https://i.ytimg.com/vi/qmGyHzJF-kg/maxresdefault.jpg",
       "viewCount": 1917,
-      "likeCount": 22
+      "likeCount": 22,
+      "commentCount": 3
     },
     {
       "id": "L051wrX5KR8",
@@ -46,7 +61,8 @@
       "publishedAt": "2026-10-25T22:18:38Z",
       "thumbnail": "https://i.ytimg.com/vi/L051wrX5KR8/maxresdefault.jpg",
       "viewCount": 1217,
-      "likeCount": 26
+      "likeCount": 26,
+      "commentCount": 2
     },
     {
       "id": "JrLmGMfz3NM",
@@ -54,7 +70,8 @@
       "publishedAt": "2026-07-03T18:59:47Z",
       "thumbnail": "https://i.ytimg.com/vi/JrLmGMfz3NM/maxresdefault.jpg",
       "viewCount": 2562,
-      "likeCount": 71
+      "likeCount": 71,
+      "commentCount": 36
     },
     {
       "id": "49qavEmGUDM",
@@ -62,7 +79,8 @@
       "publishedAt": "2026-06-23T08:48:31Z",
       "thumbnail": "https://i.ytimg.com/vi/49qavEmGUDM/maxresdefault.jpg",
       "viewCount": 919,
-      "likeCount": 33
+      "likeCount": 33,
+      "commentCount": 20
     },
     {
       "id": "WCmA3DG9TXA",
@@ -70,7 +88,8 @@
       "publishedAt": "2026-06-20T11:46:54Z",
       "thumbnail": "https://i.ytimg.com/vi/WCmA3DG9TXA/maxresdefault.jpg",
       "viewCount": 1276,
-      "likeCount": 25
+      "likeCount": 25,
+      "commentCount": 1
     },
     {
       "id": "ohbtjTdiAko",
@@ -78,7 +97,8 @@
       "publishedAt": "2026-05-23T13:14:22Z",
       "thumbnail": "https://i.ytimg.com/vi/ohbtjTdiAko/maxresdefault.jpg",
       "viewCount": 1266,
-      "likeCount": 22
+      "likeCount": 22,
+      "commentCount": 3
     }
   ],
   "history": [
@@ -87,6 +107,14 @@
       "subscribers": 119,
       "views": 52432,
       "videoCount": 17
+    },
+    {
+      "timestamp": "2026-12-01T18:37:23Z",
+      "subscribers": 119,
+      "views": 52432,
+      "videoCount": 17,
+      "likes": 578,
+      "comments": 173
     }
   ]
 }

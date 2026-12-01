@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "status": "not_connected",
+  "updatedAt": null,
+  "message": "Добавь YOUTUBE_API_KEY в GitHub Actions Secrets и запусти workflow Update YouTube stats.",
+  "channel": {
+    "id": null,
+    "title": "JexiCZ",
+    "description": "",
+    "customUrl": "@JexiCZ",
+    "thumbnail": null,
+    "subscribers": null,
+    "subscriberCountVisible": true,
+    "views": null,
+    "videoCount": null
+  },
+  "latestVideos": [],
+  "history": []
+}

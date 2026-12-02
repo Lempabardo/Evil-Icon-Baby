@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "ok",
-  "updatedAt": "2026-12-01T18:37:23Z",
+  "updatedAt": "2026-12-02T15:07:10Z",
   "message": "Публичные данные получены через YouTube Data API.",
   "channel": {
     "id": "UChGJhHxy5IUjoXQbmtGxviQ",
@@ -12,7 +12,7 @@
     "banner": "https://yt3.googleusercontent.com/lk8ffE8A21sAc-jgdDcqXcVdePaKH051cpME4HTAC_nRAYph9_HSGk___DT0iiZDDKRQkQsIug",
     "subscribers": 119,
     "subscriberCountVisible": true,
-    "views": 52432,
+    "views": 52454,
     "videoCount": 17,
     "uploadsPlaylistId": "UUhGJhHxy5IUjoXQbmtGxviQ",
     "totals": {
@@ -78,7 +78,7 @@
       "title": "ПОЗОР ЗА МАСКОЙ 2: Разрушил Жизнь За 48 Часов!",
       "publishedAt": "2026-06-23T08:48:31Z",
       "thumbnail": "https://i.ytimg.com/vi/49qavEmGUDM/maxresdefault.jpg",
-      "viewCount": 919,
+      "viewCount": 920,
       "likeCount": 33,
       "commentCount": 20
     },
@@ -112,6 +112,14 @@
       "timestamp": "2026-12-01T18:37:23Z",
       "subscribers": 119,
       "views": 52432,
+      "videoCount": 17,
+      "likes": 578,
+      "comments": 173
+    },
+    {
+      "timestamp": "2026-12-02T15:07:10Z",
+      "subscribers": 119,
+      "views": 52454,
       "videoCount": 17,
       "likes": 578,
       "comments": 173

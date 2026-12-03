@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "ok",
-  "updatedAt": "2026-12-02T15:07:10Z",
+  "updatedAt": "2026-12-03T17:18:05Z",
   "message": "Публичные данные получены через YouTube Data API.",
   "channel": {
     "id": "UChGJhHxy5IUjoXQbmtGxviQ",
@@ -12,7 +12,7 @@
     "banner": "https://yt3.googleusercontent.com/lk8ffE8A21sAc-jgdDcqXcVdePaKH051cpME4HTAC_nRAYph9_HSGk___DT0iiZDDKRQkQsIug",
     "subscribers": 119,
     "subscriberCountVisible": true,
-    "views": 52454,
+    "views": 52456,
     "videoCount": 17,
     "uploadsPlaylistId": "UUhGJhHxy5IUjoXQbmtGxviQ",
     "totals": {
@@ -21,7 +21,7 @@
       "videosScanned": 17,
       "playlistItemsFound": 17,
       "complete": true,
-      "scannedAt": "2026-12-01T18:37:23Z",
+      "scannedAt": "2026-12-03T17:18:05Z",
       "missingLikeStats": 0,
       "missingCommentStats": 0,
       "maxVideos": 20000
@@ -120,6 +120,14 @@
       "timestamp": "2026-12-02T15:07:10Z",
       "subscribers": 119,
       "views": 52454,
+      "videoCount": 17,
+      "likes": 578,
+      "comments": 173
+    },
+    {
+      "timestamp": "2026-12-03T17:18:05Z",
+      "subscribers": 119,
+      "views": 52456,
       "videoCount": 17,
       "likes": 578,
       "comments": 173

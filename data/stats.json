@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "ok",
-  "updatedAt": "2026-12-03T17:18:05Z",
+  "updatedAt": "2026-12-04T09:40:03Z",
   "message": "Публичные данные получены через YouTube Data API.",
   "channel": {
     "id": "UChGJhHxy5IUjoXQbmtGxviQ",
@@ -12,7 +12,7 @@
     "banner": "https://yt3.googleusercontent.com/lk8ffE8A21sAc-jgdDcqXcVdePaKH051cpME4HTAC_nRAYph9_HSGk___DT0iiZDDKRQkQsIug",
     "subscribers": 119,
     "subscriberCountVisible": true,
-    "views": 52456,
+    "views": 52460,
     "videoCount": 17,
     "uploadsPlaylistId": "UUhGJhHxy5IUjoXQbmtGxviQ",
     "totals": {
@@ -33,7 +33,7 @@
       "title": "Попросил админа помочь: 🖤 #minecraft #майнкрафт #meme #shorts  #memes #minecraftmemes",
       "publishedAt": "2026-11-16T16:20:45Z",
       "thumbnail": "https://i.ytimg.com/vi/jnHGNUdnUiQ/maxresdefault.jpg",
-      "viewCount": 2435,
+      "viewCount": 2437,
       "likeCount": 17,
       "commentCount": 4
     },
@@ -51,7 +51,7 @@
       "title": "Когда перепутал + и - координаты 💀💀 #minecraft #майнкрафт #3danimation #memes #minecraftmemes",
       "publishedAt": "2026-11-08T22:47:53Z",
       "thumbnail": "https://i.ytimg.com/vi/qmGyHzJF-kg/maxresdefault.jpg",
-      "viewCount": 1917,
+      "viewCount": 1918,
       "likeCount": 22,
       "commentCount": 3
     },
@@ -128,6 +128,14 @@
       "timestamp": "2026-12-03T17:18:05Z",
       "subscribers": 119,
       "views": 52456,
+      "videoCount": 17,
+      "likes": 578,
+      "comments": 173
+    },
+    {
+      "timestamp": "2026-12-04T09:40:03Z",
+      "subscribers": 119,
+      "views": 52460,
       "videoCount": 17,
       "likes": 578,
       "comments": 173

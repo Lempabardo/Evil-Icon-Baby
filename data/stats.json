@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "status": "ok",
-  "updatedAt": "2026-12-04T09:40:03Z",
+  "updatedAt": "2026-12-04T19:02:31Z",
   "message": "Публичные данные получены через YouTube Data API.",
   "channel": {
     "id": "UChGJhHxy5IUjoXQbmtGxviQ",
@@ -21,7 +21,7 @@
       "videosScanned": 17,
       "playlistItemsFound": 17,
       "complete": true,
-      "scannedAt": "2026-12-03T17:18:05Z",
+      "scannedAt": "2026-12-04T19:02:31Z",
       "missingLikeStats": 0,
       "missingCommentStats": 0,
       "maxVideos": 20000
@@ -134,6 +134,14 @@
     },
     {
       "timestamp": "2026-12-04T09:40:03Z",
+      "subscribers": 119,
+      "views": 52460,
+      "videoCount": 17,
+      "likes": 578,
+      "comments": 173
+    },
+    {
+      "timestamp": "2026-12-04T19:02:31Z",
       "subscribers": 119,
       "views": 52460,
       "videoCount": 17,
